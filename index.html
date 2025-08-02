@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Whatsapp_clone</title>
+  </head>
+  <body>
+    <main>
+      <!-- Dynamic content will be rendered here -->
+    </main>
+
+    <!-- Sign Up/Login Modal -->
+    <div id="auth-modal" class="auth-modal">
+      <div class="auth-modal-content">
+        <h2 id="auth-title">Sign Up</h2>
+        <form id="auth-form">
+          <div id="signup-fields">
+            <input
+              type="text"
+              id="signup-name"
+              name="signup-name"
+              placeholder="Full Name"
+              required
+            />
+            <input
+              type="text"
+              id="signup-username"
+              name="signup-username"
+              placeholder="Username"
+              required
+            />
+            <input
+              type="password"
+              id="signup-password"
+              name="signup-password"
+              placeholder="Password"
+              required
+            />
+            <input
+              type="url"
+              id="signup-pic"
+              name="signup-pic"
+              placeholder="Profile Pic URL (optional)"
+            />
+          </div>
+          <div id="login-fields" style="display: none">
+            <input
+              type="text"
+              id="login-username"
+              name="login-username"
+              placeholder="Username"
+              required
+            />
+            <input
+              type="password"
+              id="login-password"
+              name="login-password"
+              placeholder="Password"
+              required
+            />
+          </div>
+          <button type="submit" id="auth-submit">Sign Up</button>
+        </form>
+        <p id="auth-toggle-text">
+          Already have an account? <a href="#" id="toggle-auth">Login</a>
+        </p>
+        <p id="auth-error" style="color: red; display: none"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
